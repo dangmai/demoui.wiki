@@ -11,4 +11,5 @@ Overlay:
 - Player Selection
 - Event List
 - Scoreboard
-- Demo Timescale
+- Demo 
+- X-Ray Toggle
