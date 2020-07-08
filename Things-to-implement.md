@@ -11,3 +11,4 @@ Overlay:
 - Player Selection
 - Event List
 - Scoreboard
+- Demo Timescale
